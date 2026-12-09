@@ -1,0 +1,12 @@
+[user]
+    name = Northbridge Accessibility Lab
+    email = a11y-lab@nullzone.ai
+[init]
+    defaultBranch = main
+[push]
+    default = current
+[pull]
+    rebase = false
+[alias]
+    st = status -sb
+    last = log -1 --stat
