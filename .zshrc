@@ -15,7 +15,7 @@ setopt SHARE_HISTORY HIST_IGNORE_DUPS
 export EDITOR=vim
 
 # Private lab packages live on GitHub Packages
-export NPM_CONFIG_SCOPE="@northbridge"
+export NPM_CONFIG_SCOPE="@nsu-a11y-lab"
 source "$HOME/.npmrc.zsh" 2>/dev/null || true
 
 # Aliases we use every week

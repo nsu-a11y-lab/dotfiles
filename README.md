@@ -11,7 +11,7 @@ new lab machines start acting like the old ones after one clone.
 
 - `.zshrc` — prompt, history settings, and the handful of aliases we actually
   use during a11y test passes
-- `.npmrc` — scope mapping so `@northbridge/*` packages resolve from GitHub
+- `.npmrc` — scope mapping so `@nsu-a11y-lab/*` packages resolve from GitHub
   Packages (token is read from the environment, never committed)
 - `.gitconfig` — conservative defaults so nobody commits a half-finished
   rebase by accident
@@ -25,5 +25,5 @@ ln -s ~/.dotfiles/.gitconfig ~/.gitconfig
 ```
 
 The `.npmrc` expects `GITHUB_TOKEN` in your environment. Ask in the lab
-channel for the read token if you're installing `@northbridge/a11y-diagnostics`
+channel for the read token if you're installing `@nsu-a11y-lab/a11y-diagnostics`
 on a new machine.
